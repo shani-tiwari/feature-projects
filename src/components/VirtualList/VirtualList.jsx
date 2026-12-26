@@ -53,3 +53,18 @@ function VirtualList({ data, renderRow = () => {} }) {
 }
 
 export default VirtualList;
+
+
+/** call
+ * <VirtualList
+            data={data}
+            renderRow={(row) => {
+              // pass custom JSX - as per your requirement
+              return (
+                <div className=" bg-white/40 w-28 text-center mb-px h-10">
+                  row - {row}
+                </div>
+              );
+            }}
+          />
+ */
